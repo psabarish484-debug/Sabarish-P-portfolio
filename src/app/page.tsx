@@ -453,17 +453,7 @@ export default function PortfolioPage() {
                         <Github className="w-3.5 h-3.5" />
                         <span>Code</span>
                       </a>
-                      {project.liveUrl && (
-                        <a
-                          href={project.liveUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="text-[#ff004f] hover:underline inline-flex items-center gap-1"
-                        >
-                          <span>Live Demo</span>
-                          <ArrowUpRight className="w-3.5 h-3.5" />
-                        </a>
-                      )}
+                    
                     </div>
                   </div>
                 </div>
